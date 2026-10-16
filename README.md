@@ -12,7 +12,7 @@ Scrapmovie is a scraper for movies / series / etc.. from scratch
 
 ### ✨ Features
 
-- 🔍 Multi-site search (Flixbaba)
+- 🔍 Search on Flixbaba
 - 🎯 Filter by media type (Film/Series/Anime)
 - 🌍 Filter by language (VF/VO/VOSTFR)
 - ✅ Automatic link verification (checks if links are accessible)
