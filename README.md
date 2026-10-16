@@ -12,7 +12,7 @@ Scrapmovie is a scraper for movies / series / etc.. from scratch
 
 ### ✨ Features
 
-- 🔍 Multi-site search (FrenchStream, Flixbaba)
+- 🔍 Multi-site search (Flixbaba)
 - 🎯 Filter by media type (Film/Series/Anime)
 - 🌍 Filter by language (VF/VO/VOSTFR)
 - ✅ Automatic link verification (checks if links are accessible)
@@ -30,7 +30,6 @@ Scrapmovie is a scraper for movies / series / etc.. from scratch
 - pip (Python package manager)
 
 ### Clone the repository
-
 ```bash
 git clone https://github.com/RavenDeleted/Scrapmovie.git
 cd Scrapmovie
