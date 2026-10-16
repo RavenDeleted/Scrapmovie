@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Scrapmovie - Multi-site movie/series/anime scraper with CLI interface
+Scrapmovie - movie/series/anime scraper with CLI interface
 
 Author: R4ven :)
 Version: 2.2.0
