@@ -24,14 +24,6 @@ init(autoreset=True)
 
 SITES = [
     {
-        "nom": "FrenchStream",
-        "domaine": "https://frenchstream.video",
-        "formats_recherche": ["/search/{query}/"],
-        "pattern_film": "/film/",
-        "pattern_serie": "/serie/",
-        "actif": True
-    },
-    {
         "nom": "Flixbaba",
         "domaine": "https://flixbaba.gd",
         "formats_recherche": ["/search?q={query}"],
